@@ -1,0 +1,365 @@
+.my-navbar {
+    background-color: #6d1c10;
+    padding: 15px;
+    width: 100%;
+}
+
+.my-navbar .navbar-brand {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.my-navbar .nav-link {
+    color: white;
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+.my-navbar .nav-link:hover {
+    color: orange;
+}
+
+.my-navbar .navbar-toggler {
+    border-color: white;
+}
+
+
+.offers-card {
+    display: block;
+    width: 70%;
+    height: 100px;
+    margin: auto;
+    background-color: #ce887c;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 10px;
+    
+}
+
+.small-card:hover {
+    background-color: #91402f;
+    color: white;
+}
+.baner{
+    height:600px;
+    width: 100%;
+    background-image: url(images/restaurant.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.baner-card{
+height: 300px;
+width: 700px;
+background-color: #dcc8b0;
+border-radius: 20px;
+}
+.baner-content {
+    padding: 30px;
+}
+
+.baner-content h1 {
+    font-size: 45px;
+    font-weight: bold;
+    color: rgb(36, 37, 37);
+}
+
+.baner-content p {
+    font-size: 20px;
+    margin-top: 15px;
+    color: rgb(19, 19, 19);
+}
+.button-menu{
+    background-color: black;
+    color: aliceblue;
+    
+}
+.abt-sec{
+    padding: 50px;
+    margin: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.abt-content{
+    background-color: #b28e62;
+    height: 50%;
+    width: 60%;
+    border-radius: 25px;
+    box-shadow: 10px 10px 10px black;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.abt-content p{
+    padding: 30px;
+    font-size: 20px;
+}
+.abt-content:hover{
+   transform: translateY(-20px);
+}
+
+.review-section {
+    padding: 20px 20px;
+    text-align: center;
+}
+
+.review-section h1 {
+    color: rgb(26, 21, 21);
+    margin-bottom: 30px;
+}
+
+.review-card {
+    background-color: #d59c74;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.review-card h5 {
+    color: brown;
+}
+
+.stars {
+    color: rgb(240, 237, 40);
+    font-size: 20px;
+}
+
+.menu-section {
+            padding: 40px ;
+        }
+
+        .menu-heading {
+            text-align: center;
+            color: #7b3c1ad7;
+            margin-bottom: 30px;
+        }
+        .menu-card {
+            background-color: rgb(229, 220, 209);
+            border-radius: 15px;
+            padding: 15px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .menu-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .menu-card h5 {
+            color: #7b263c;
+            margin-top: 15px;
+        }
+
+        .cake-price {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .carousel-inner{
+    height: 700px;
+    
+}
+.carousel-item active img{
+    object-fit: cover;
+
+}
+        
+.contact-sec {
+    padding: 40px;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.contact-content h1,
+.contact-content h2 {
+    color: brown;
+    margin-bottom: 20px;
+}
+
+.contact-content table {
+    margin-top: 20px;
+    background-color: white;
+}
+
+.contact-content th {
+    background-color: brown;
+    color: white;
+}
+
+.contact-content td {
+    padding: 12px;
+}
+
+/* Highlight weekends separately */
+.weekend td {
+    background-color: #ffe0b2;
+    font-weight: bold;
+}
+ footer{
+    background-color: rgb(109, 28, 16);
+    color: aliceblue;
+    height: 100px;
+    text-align: center;
+    
+ }
+
+
+ @media (max-width: 768px) {
+
+    .banner-content h1 {
+        font-size: 28px;
+    }
+
+    .banner-content p {
+        font-size: 18px;
+    }
+
+    .home-banner {
+        height: 350px;
+    }
+
+    .gallery-img {
+        height: 220px;
+    }
+
+    .navbar-collapse {
+        background-color: rgb(109, 28, 16);
+        padding: 15px;
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px;
+    }
+}
+
+ .card{
+    height: 300px;
+    width: 300px;
+    background-color: #b28e62;
+    border-radius: 15px;
+    padding: 20px;
+ }
+        
+ .container{
+    display: flex;
+    padding: 50px;
+ }
+ 
+ .btn-centre{
+    text-align: center;
+    margin: 20px;
+ }
+
+ a button{
+    background-color: #7b263c;
+    color: aliceblue;
+ }
+
+
+/* Menu Table Heading */
+
+.table-title {
+    background-color: rgb(109, 28, 16) !important;
+    color: white !important;
+    font-size: 22px;
+    padding: 15px;
+}
+
+/* Available Food Items */
+
+.available {
+    background-color: #d4edda !important;
+    color: #155724 !important;
+    font-weight: bold;
+}
+
+/* Unavailable Food Items */
+
+.unavailable {
+    background-color: #f8d7da !important;
+    color: #721c24 !important;
+    font-weight: bold;
+}
+
+
+
+
+.offers-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.offers-heading {
+    color: brown;
+    margin-bottom: 30px;
+}
+
+.offer-card {
+    background-color: #e2bca1;
+    padding: 20px;
+    border-radius: 10px;
+    height: 100%;
+}
+
+
+
+.offer-card h4 {
+    margin-top: 15px;
+    color: brown;
+}
+
+.offer-card p {
+    margin: 8px;
+}
+
+.discount-price {
+    color: green;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.offer-card del {
+    color: grey;
+}
+
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #121111;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.back-to-top:hover {
+    background-color: rgb(237, 234, 228);
+    color: rgb(15, 15, 15);
+}
