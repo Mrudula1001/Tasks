@@ -28,7 +28,7 @@
 .offers-card {
     display: block;
     width: 70%;
-    height: 100px;
+    height: 80px;
     margin: auto;
     background-color: #ce887c;
     color: white;
@@ -50,17 +50,22 @@
     background-position: center;
     background-repeat: no-repeat;
     display: flex;
-    justify-content: center;
-    align-items: center;
-
+    flex-direction: column;
+    justify-content: flex-start;
+   align-items: center;
 }
 
 .baner-card{
-height: 300px;
+height: 250px;
 width: 700px;
+justify-self: center;
+align-items: center;
+text-align: center;
 background-color: #dcc8b0;
 border-radius: 20px;
+margin-top: 50px;
 }
+
 .baner-content {
     padding: 30px;
 }
@@ -81,9 +86,25 @@ border-radius: 20px;
     color: aliceblue;
     
 }
+
+.booking-buttons {
+    display: block;
+    text-align: center;
+    margin: 30px;
+}
+
+.booking-buttons button {
+    background-color: #6d1c10;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    margin: 10px;
+    transition: 0.3s;
+}
 .abt-sec{
-    padding: 50px;
-    margin: 50px;
+    padding: 20px;
+    margin: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -91,8 +112,8 @@ border-radius: 20px;
 
 .abt-content{
     background-color: #b28e62;
-    height: 50%;
-    width: 60%;
+    height:200px;
+    width: 75%;
     border-radius: 25px;
     box-shadow: 10px 10px 10px black;
     text-align: center;
@@ -208,7 +229,6 @@ border-radius: 20px;
     padding: 12px;
 }
 
-/* Highlight weekends separately */
 .weekend td {
     background-color: #ffe0b2;
     font-weight: bold;
@@ -279,8 +299,6 @@ border-radius: 20px;
  }
 
 
-/* Menu Table Heading */
-
 .table-title {
     background-color: rgb(109, 28, 16) !important;
     color: white !important;
@@ -288,15 +306,11 @@ border-radius: 20px;
     padding: 15px;
 }
 
-/* Available Food Items */
-
 .available {
     background-color: #d4edda !important;
     color: #155724 !important;
     font-weight: bold;
 }
-
-/* Unavailable Food Items */
 
 .unavailable {
     background-color: #f8d7da !important;
@@ -362,4 +376,142 @@ border-radius: 20px;
 .back-to-top:hover {
     background-color: rgb(237, 234, 228);
     color: rgb(15, 15, 15);
+}
+
+
+/* Form Section */
+
+.form-section {
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #fff5ee;
+    border-radius: 10px;
+}
+
+.form-section h1 {
+    text-align: center;
+    color: #6d1c10;
+    margin-bottom: 25px;
+}
+
+.form-section label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+.form-section input:focus,
+.form-section select:focus,
+.form-section textarea:focus {
+    border: 2px solid #6d1c10;
+    box-shadow: 0 0 5px #b77b70;
+    outline: none;
+}
+
+.form-section button {
+    background-color: #6d1c10;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.form-section button:hover {
+    background-color: #a34a35;
+}
+
+/* Form  */
+
+.form-section {
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #e35c68;
+    border-radius: 10px;
+}
+
+.form-section h1 {
+    text-align: center;
+    color: #0f0e0e;
+    margin-bottom: 25px;
+}
+
+.form-section label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+    width: 100%;
+    margin-top: 5px;
+    padding: 10px;
+}
+
+.form-section input:focus,
+.form-section select:focus,
+.form-section textarea:focus {
+    border: 2px solid #6d1c10;
+    box-shadow: 0 0 5px #b77b70;
+    outline: none;
+}
+
+.form-section button {
+    background-color: #6d1c10;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.form-section button:hover {
+    background-color: #a34a35;
+}
+
+.newsletter {
+    background-color: #c4e9f1;
+    color: rgb(54, 52, 52);
+    text-align: center;
+    padding: 30px;
+}
+
+.newsletter input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: none;
+}
+
+.newsletter button {
+    padding: 10px 20px;
+    background-color: rgb(216, 168, 78);
+    border: none;
+    border-radius: 5px;
+}
+
+
+
+@media (max-width: 768px) {
+    .form-section {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .newsletter input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
 }
